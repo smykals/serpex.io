@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://serpex.io/sitemap.xml
